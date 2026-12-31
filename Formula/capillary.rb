@@ -1,9 +1,9 @@
 class Capillary < Formula
   desc "Build native desktop applications with Blood and web technologies"
   homepage "https://github.com/dgtlss/capillary-sdk"
-  url "https://github.com/dgtlss/capillary-sdk/releases/download/v1.1.0/capillary-sdk-1.1.0.zip"
-  version "1.1.0"
-  sha256 "8202dc7fa19ef7ba2c325e87717a3903ae04fdc528b8f2fb64272a1dcd89f01f"
+  url "https://github.com/dgtlss/capillary-sdk/releases/download/v1.2.0/capillary-sdk-1.2.0.zip"
+  version "1.2.0"
+  sha256 "8d67f57e5c37b97085d8bee25c930420d6b955f1422dbd5aa0762d6417234586"
   license "MIT"
 
   depends_on "python@3.12"
